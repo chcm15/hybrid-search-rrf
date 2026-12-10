@@ -1,0 +1,26 @@
+{
+  "_comment": "Grupos de sinônimos usados pelo embedding simulado e pelo reranker local. A busca BM25 não usa este arquivo.",
+  "groups": [
+    ["cancelar", "cancelamento", "desmarcar", "anular", "desistir"],
+    ["reserva", "reservar", "agendamento", "marcação", "reunião"],
+    ["sala", "salas", "espaço", "ambiente"],
+    ["senha", "credencial"],
+    ["entrar", "entrada", "logar", "login", "acessar"],
+    ["reembolso", "estorno", "devolução", "dinheiro"],
+    ["lembrete", "lembretes", "aviso", "notificação", "notificações", "alerta"],
+    ["convidado", "convidados", "visitante", "participante"],
+    ["internet", "wifi", "wi-fi", "rede", "conectar"],
+    ["comida", "lanche", "lanches", "refeição", "refeições", "alimentação"],
+    ["perdi", "perder", "perdido", "esquecido", "esquecidos", "objeto", "objetos"],
+    ["cadeirante", "acessibilidade", "rampa", "adaptado"],
+    ["carro", "estacionamento", "estacionar", "vaga", "vagas", "parar"],
+    ["excluir", "apagar", "remover", "removidos"],
+    ["conta", "cadastro"],
+    ["taxa", "multa"],
+    ["fatura", "cobrança"],
+    ["calendário", "agenda"],
+    ["início", "começar", "iniciar"],
+    ["código", "sms", "autenticador", "etapas"],
+    ["tardio", "atraso", "cima"]
+  ]
+}

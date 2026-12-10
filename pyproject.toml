@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-search-rrf"
+version = "0.1.0"
+description = "Busca híbrida BM25 e vetorial com fusão RRF e reranking."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+# O núcleo usa só a biblioteca padrão.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["hybrid"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

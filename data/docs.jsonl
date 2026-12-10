@@ -1,0 +1,26 @@
+{"id": "d01", "title": "Como reservar uma sala", "text": "Abra o aplicativo, escolha a unidade, a data e o horário, e toque em Reservar. A reserva aparece na aba Minhas reservas e no seu calendário."}
+{"id": "d02", "title": "Cancelar uma reserva", "text": "Em Minhas reservas, abra a reserva e toque em Cancelar. Cancelamentos feitos com mais de 24 horas de antecedência não têm custo."}
+{"id": "d03", "title": "Taxa de cancelamento tardio", "text": "Cancelar com menos de 24 horas de antecedência gera uma taxa de 30% do valor da reserva. O percentual é fictício e a taxa aparece na próxima fatura."}
+{"id": "d04", "title": "Reembolso", "text": "O reembolso de uma reserva paga com cartão cai no mesmo cartão em até 10 dias úteis. Reservas pagas com créditos voltam como créditos na hora."}
+{"id": "d05", "title": "Erro R-201", "text": "O erro R-201 significa que o horário escolhido já foi ocupado por outra pessoa. Atualize a lista de horários e escolha outro."}
+{"id": "d06", "title": "Erro R-202", "text": "O erro R-202 aparece quando a reserva passa do limite de 4 horas seguidas. Divida a reserva em dois blocos ou peça uma exceção ao administrador."}
+{"id": "d07", "title": "Erro P-310", "text": "O erro P-310 indica cartão recusado pelo emissor. Confira a validade do cartão ou cadastre outra forma de pagamento."}
+{"id": "d08", "title": "Erro P-311", "text": "O erro P-311 aparece quando o pagamento expira antes da confirmação. A reserva fica pendente por 15 minutos e depois é liberada."}
+{"id": "d09", "title": "Erro L-401", "text": "O erro L-401 indica senha incorreta. Depois de 5 tentativas erradas a conta fica bloqueada por 30 minutos."}
+{"id": "d10", "title": "Erro L-402", "text": "O erro L-402 indica conta bloqueada por segurança. Use a opção Esqueci minha senha na tela de entrada para desbloquear."}
+{"id": "d11", "title": "Trocar a senha", "text": "Em Perfil, toque em Segurança e depois em Trocar senha. A nova senha precisa ter 10 caracteres ou mais."}
+{"id": "d12", "title": "Verificação em duas etapas", "text": "Ative a verificação em duas etapas em Perfil, Segurança. O código chega por SMS ou por um aplicativo autenticador."}
+{"id": "d13", "title": "Convidar participantes", "text": "Ao criar a reserva, toque em Adicionar convidados e informe o e-mail de cada pessoa. Cada convidado recebe um convite com o endereço da unidade."}
+{"id": "d14", "title": "Convidados na portaria", "text": "Convidados externos precisam apresentar documento com foto na portaria. O nome deles precisa estar na lista da reserva."}
+{"id": "d15", "title": "Wi-Fi das unidades", "text": "A rede sem fio das unidades se chama Visitantes e a senha fica impressa na mesa de cada sala. A senha muda toda segunda-feira."}
+{"id": "d16", "title": "Projetor e tela", "text": "As salas médias e grandes têm projetor com entrada HDMI. Adaptadores podem ser retirados na recepção."}
+{"id": "d17", "title": "Lembretes", "text": "O aplicativo envia um lembrete 30 minutos antes do início da reserva. Você pode desligar os lembretes em Perfil, Notificações."}
+{"id": "d18", "title": "Sincronizar com calendário externo", "text": "Em Perfil, Integrações, conecte seu calendário para que as reservas apareçam automaticamente. A sincronização acontece a cada 5 minutos."}
+{"id": "d19", "title": "Planos e créditos", "text": "O plano Básico inclui 10 créditos por mês e o plano Equipe inclui 50. Créditos não usados expiram no fim do mês."}
+{"id": "d20", "title": "Fatura mensal", "text": "A fatura mensal fica disponível no dia 5 em Perfil, Pagamentos. Ela lista reservas, taxas e créditos usados."}
+{"id": "d21", "title": "Excluir conta", "text": "Para excluir sua conta, vá em Perfil, Privacidade e toque em Excluir conta. Os dados são removidos dos servidores em até 30 dias."}
+{"id": "d22", "title": "Acessibilidade", "text": "Todas as unidades têm rampa e banheiro adaptado. Salas com mesa de altura regulável estão marcadas com um ícone no mapa."}
+{"id": "d23", "title": "Estacionamento", "text": "As unidades têm vagas rotativas para quem tem reserva ativa. O ticket é validado na recepção."}
+{"id": "d24", "title": "Objetos esquecidos", "text": "Objetos esquecidos ficam guardados na recepção por 30 dias. Depois desse prazo eles são doados."}
+{"id": "d25", "title": "Alimentação nas salas", "text": "É permitido levar lanches para as salas. Refeições completas só podem ser feitas na copa."}
+{"id": "d26", "title": "Check-in", "text": "Faça o check-in pelo QR code na porta da sala em até 10 minutos depois do início. Sem check-in, a reserva é liberada para outras pessoas."}

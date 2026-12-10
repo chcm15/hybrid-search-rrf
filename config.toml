@@ -1,0 +1,18 @@
+[run]
+docs = "data/docs.jsonl"
+queries = "data/queries.jsonl"
+thesaurus = "data/thesaurus.json"
+ndcg_k = 10
+recall_k = 5
+
+[search]
+# Quantos candidatos cada recuperador devolve antes da fusão.
+candidates = 20
+bm25_k1 = 1.2
+bm25_b = 0.75
+# Dimensões do embedding local simulado.
+dims = 512
+# Constante da Reciprocal Rank Fusion (60 é o valor do artigo original).
+rrf_k = 60
+# Quantos candidatos da fusão passam pelo reranker.
+rerank_depth = 10

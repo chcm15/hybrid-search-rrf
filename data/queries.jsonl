@@ -1,0 +1,26 @@
+{"id": "q01", "type": "lexica", "query": "erro R-202", "relevant": ["d06"]}
+{"id": "q02", "type": "lexica", "query": "R-201", "relevant": ["d05"]}
+{"id": "q03", "type": "lexica", "query": "P-311", "relevant": ["d08"]}
+{"id": "q04", "type": "lexica", "query": "L-402", "relevant": ["d10"]}
+{"id": "q05", "type": "lexica", "query": "codigo P-310", "relevant": ["d07"]}
+{"id": "q06", "type": "lexica", "query": "HDMI", "relevant": ["d16"]}
+{"id": "q07", "type": "lexica", "query": "QR code", "relevant": ["d26"]}
+{"id": "q08", "type": "lexica", "query": "plano Equipe", "relevant": ["d19"]}
+{"id": "q09", "type": "semantica", "query": "como desmarcar um agendamento", "relevant": ["d02"]}
+{"id": "q10", "type": "semantica", "query": "devolução do dinheiro depois de desistir", "relevant": ["d04"]}
+{"id": "q11", "type": "semantica", "query": "esqueci a credencial e não consigo logar", "relevant": ["d10", "d09"]}
+{"id": "q12", "type": "semantica", "query": "como conectar na internet da unidade", "relevant": ["d15"]}
+{"id": "q13", "type": "semantica", "query": "trazer comida para o espaço", "relevant": ["d25"]}
+{"id": "q14", "type": "semantica", "query": "perdi meu guarda-chuva", "relevant": ["d24"]}
+{"id": "q15", "type": "semantica", "query": "aviso antes da reunião começar", "relevant": ["d17"]}
+{"id": "q16", "type": "semantica", "query": "cadeirante consegue chegar", "relevant": ["d22"]}
+{"id": "q17", "type": "semantica", "query": "onde parar o carro", "relevant": ["d23"]}
+{"id": "q18", "type": "semantica", "query": "remover meu cadastro", "relevant": ["d21"]}
+{"id": "q19", "type": "mista", "query": "multa por cancelar em cima da hora", "relevant": ["d03"]}
+{"id": "q20", "type": "mista", "query": "visitante sem documento na portaria", "relevant": ["d14"]}
+{"id": "q21", "type": "mista", "query": "código por SMS para logar", "relevant": ["d12"]}
+{"id": "q22", "type": "mista", "query": "reserva liberada sem check-in", "relevant": ["d26"]}
+{"id": "q23", "type": "mista", "query": "pagamento expirou e a marcação ficou pendente", "relevant": ["d08"]}
+{"id": "q24", "type": "mista", "query": "conta bloqueada depois de errar a senha", "relevant": ["d09", "d10"]}
+{"id": "q25", "type": "mista", "query": "agenda externa não mostra meus agendamentos", "relevant": ["d18"]}
+{"id": "q26", "type": "mista", "query": "quando sai a cobrança do mês", "relevant": ["d20"]}
